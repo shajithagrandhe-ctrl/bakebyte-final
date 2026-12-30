@@ -1,0 +1,710 @@
+[
+  {
+    "id": "bday-cakes",
+    "name": "bday cakes",
+    "items": [
+      {
+        "src": "/assets/images/collections/bday-cakes/wine-glass-38th-birthday.jpeg",
+        "title": "Wine glass and pink rose 38th birthday cake",
+        "alt": "Wine glass and pink rose 38th birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/gold-white-rose-13th-birthday.jpeg",
+        "title": "White and chocolate 13th birthday cake with gold leaves and roses",
+        "alt": "White and chocolate 13th birthday cake with gold leaves and roses",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/bumblebee-transformers-birthday.jpeg",
+        "title": "Bumblebee Transformers birthday cake with city skyline",
+        "alt": "Bumblebee Transformers birthday cake with city skyline",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/lavender-princess-first-birthday.jpeg",
+        "title": "Lavender princess and butterfly first birthday cake",
+        "alt": "Lavender princess and butterfly first birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/winnie-pooh-honey-birthday.jpeg",
+        "title": "Winnie the Pooh and Tigger honey drip birthday cake",
+        "alt": "Winnie the Pooh and Tigger honey drip birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/pink-fairy-butterfly-birthday.jpeg",
+        "title": "Pink fairy and butterfly birthday cake with gold accents",
+        "alt": "Pink fairy and butterfly birthday cake with gold accents",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/blue-teddy-first-birthday.jpeg",
+        "title": "Blue first birthday cake with crowned teddy bear and balloons",
+        "alt": "Blue first birthday cake with crowned teddy bear and balloons",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/naruto-anime-birthday.jpeg",
+        "title": "Naruto anime birthday cake with orange and black decorations",
+        "alt": "Naruto anime birthday cake with orange and black decorations",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/white-gold-35th-birthday.jpeg",
+        "title": "White and gold textured 35th birthday cake",
+        "alt": "White and gold textured 35th birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/46.jpg",
+        "title": "Twin rainbow unicorn & bear birthday cake",
+        "alt": "Twin rainbow unicorn & bear birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/45.jpg",
+        "title": "Minimalist cartoon bento birthday cake",
+        "alt": "Minimalist cartoon bento birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/44.jpg",
+        "title": "Three-tier pink & purple fairy garden birthday cake",
+        "alt": "Three-tier pink & purple fairy garden birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/43.jpg",
+        "title": "Chocolate drip suit & watch 47th birthday cake",
+        "alt": "Chocolate drip suit & watch 47th birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/42.jpg",
+        "title": "Two-tier lavender fairy 1st birthday cake",
+        "alt": "Two-tier lavender fairy 1st birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/41.jpg",
+        "title": "Blue & white photo-topper birthday cake",
+        "alt": "Blue & white photo-topper birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/40.jpg",
+        "title": "Ivory, bronze & white rose 13th birthday cake",
+        "alt": "Ivory, bronze & white rose 13th birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/39.jpg",
+        "title": "Pink & lavender butterfly doll birthday cake",
+        "alt": "Pink & lavender butterfly doll birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/38.jpg",
+        "title": "Transformers Bumblebee cityscape birthday cake",
+        "alt": "Transformers Bumblebee cityscape birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/37.jpg",
+        "title": "Winnie the Pooh & Tigger honey-pot birthday cake",
+        "alt": "Winnie the Pooh & Tigger honey-pot birthday cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/01.jpeg",
+        "title": "bday cakes · 01",
+        "alt": "bday cakes custom cake design 1",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/02.jpeg",
+        "title": "bday cakes · 02",
+        "alt": "bday cakes custom cake design 2",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/03.jpeg",
+        "title": "bday cakes · 03",
+        "alt": "bday cakes custom cake design 3",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/04.jpeg",
+        "title": "bday cakes · 04",
+        "alt": "bday cakes custom cake design 4",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/05.jpeg",
+        "title": "bday cakes · 05",
+        "alt": "bday cakes custom cake design 5",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/06.jpeg",
+        "title": "bday cakes · 06",
+        "alt": "bday cakes custom cake design 6",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/07.jpeg",
+        "title": "bday cakes · 07",
+        "alt": "bday cakes custom cake design 7",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/08.jpeg",
+        "title": "bday cakes · 08",
+        "alt": "bday cakes custom cake design 8",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/09.jpeg",
+        "title": "bday cakes · 09",
+        "alt": "bday cakes custom cake design 9",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/10.jpeg",
+        "title": "bday cakes · 10",
+        "alt": "bday cakes custom cake design 10",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/11.jpeg",
+        "title": "bday cakes · 11",
+        "alt": "bday cakes custom cake design 11",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/12.jpeg",
+        "title": "bday cakes · 12",
+        "alt": "bday cakes custom cake design 12",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/13.jpeg",
+        "title": "bday cakes · 13",
+        "alt": "bday cakes custom cake design 13",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/14.jpeg",
+        "title": "bday cakes · 14",
+        "alt": "bday cakes custom cake design 14",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/15.jpeg",
+        "title": "bday cakes · 15",
+        "alt": "bday cakes custom cake design 15",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/16.jpeg",
+        "title": "bday cakes · 16",
+        "alt": "bday cakes custom cake design 16",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/17.jpeg",
+        "title": "bday cakes · 17",
+        "alt": "bday cakes custom cake design 17",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/18.jpeg",
+        "title": "bday cakes · 18",
+        "alt": "bday cakes custom cake design 18",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/19.jpeg",
+        "title": "bday cakes · 19",
+        "alt": "bday cakes custom cake design 19",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/20.jpeg",
+        "title": "bday cakes · 20",
+        "alt": "bday cakes custom cake design 20",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/21.jpeg",
+        "title": "bday cakes · 21",
+        "alt": "bday cakes custom cake design 21",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/22.jpeg",
+        "title": "bday cakes · 22",
+        "alt": "bday cakes custom cake design 22",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/23.jpeg",
+        "title": "bday cakes · 23",
+        "alt": "bday cakes custom cake design 23",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/24.jpeg",
+        "title": "bday cakes · 24",
+        "alt": "bday cakes custom cake design 24",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/25.jpeg",
+        "title": "bday cakes · 25",
+        "alt": "bday cakes custom cake design 25",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/26.jpeg",
+        "title": "bday cakes · 26",
+        "alt": "bday cakes custom cake design 26",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/27.jpeg",
+        "title": "bday cakes · 27",
+        "alt": "bday cakes custom cake design 27",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/28.jpeg",
+        "title": "bday cakes · 28",
+        "alt": "bday cakes custom cake design 28",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/29.jpeg",
+        "title": "bday cakes · 29",
+        "alt": "bday cakes custom cake design 29",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/30.jpeg",
+        "title": "bday cakes · 30",
+        "alt": "bday cakes custom cake design 30",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/31.jpeg",
+        "title": "bday cakes · 31",
+        "alt": "bday cakes custom cake design 31",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/32.jpeg",
+        "title": "bday cakes · 32",
+        "alt": "bday cakes custom cake design 32",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/33.jpeg",
+        "title": "bday cakes · 33",
+        "alt": "bday cakes custom cake design 33",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/34.jpeg",
+        "title": "bday cakes · 34",
+        "alt": "bday cakes custom cake design 34",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/35.jpeg",
+        "title": "bday cakes · 35",
+        "alt": "bday cakes custom cake design 35",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bday-cakes/36.jpeg",
+        "title": "bday cakes · 36",
+        "alt": "bday cakes custom cake design 36",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      }
+    ]
+  },
+  {
+    "id": "baby-shower",
+    "name": "baby shower",
+    "items": [
+      {
+        "src": "/assets/images/collections/baby-shower/teddy-bear-gender-reveal.jpeg",
+        "title": "Teddy bear boy or girl baby shower cake with matching cupcakes",
+        "alt": "Teddy bear boy or girl baby shower cake with matching cupcakes",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/baby-shower/04.jpg",
+        "title": "Baby cradle naming ceremony celebration cake",
+        "alt": "Baby cradle naming ceremony celebration cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/baby-shower/01.jpeg",
+        "title": "baby shower · 01",
+        "alt": "baby shower custom cake design 1",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/baby-shower/02.jpeg",
+        "title": "baby shower · 02",
+        "alt": "baby shower custom cake design 2",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/baby-shower/03.jpeg",
+        "title": "baby shower · 03",
+        "alt": "baby shower custom cake design 3",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      }
+    ]
+  },
+  {
+    "id": "special-cakes",
+    "name": "special cakes",
+    "items": [
+      {
+        "src": "/assets/images/collections/special-cakes/romantic-anniversary.jpeg",
+        "title": "White anniversary cake with couple topper and red rose",
+        "alt": "White anniversary cake with couple topper and red rose",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/pink-couple-message.jpeg",
+        "title": "Pink and white couple cake with message toppers",
+        "alt": "Pink and white couple cake with message toppers",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/purple-floral-couple.jpeg",
+        "title": "Two-tier purple floral couple celebration cake",
+        "alt": "Two-tier purple floral couple celebration cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/family-love-heart.jpeg",
+        "title": "Heart-covered family celebration cake with fondant figures",
+        "alt": "Heart-covered family celebration cake with fondant figures",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/23.jpg",
+        "title": "KitKat hazelnut brownie tower cake",
+        "alt": "KitKat hazelnut brownie tower cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/22.jpg",
+        "title": "Merry Christmas piped tree celebration cake",
+        "alt": "Merry Christmas piped tree celebration cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/21.jpg",
+        "title": "Chocolate drip shop opening congratulations cake",
+        "alt": "Chocolate drip shop opening congratulations cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/01.jpeg",
+        "title": "special cakes · 01",
+        "alt": "special cakes custom cake design 1",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/02.jpeg",
+        "title": "special cakes · 02",
+        "alt": "special cakes custom cake design 2",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/03.jpeg",
+        "title": "special cakes · 03",
+        "alt": "special cakes custom cake design 3",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/04.jpeg",
+        "title": "special cakes · 04",
+        "alt": "special cakes custom cake design 4",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/05.jpeg",
+        "title": "special cakes · 05",
+        "alt": "special cakes custom cake design 5",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/06.jpeg",
+        "title": "special cakes · 06",
+        "alt": "special cakes custom cake design 6",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/07.jpeg",
+        "title": "special cakes · 07",
+        "alt": "special cakes custom cake design 7",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/08.jpeg",
+        "title": "special cakes · 08",
+        "alt": "special cakes custom cake design 8",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/09.jpeg",
+        "title": "special cakes · 09",
+        "alt": "special cakes custom cake design 9",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/10.jpeg",
+        "title": "special cakes · 10",
+        "alt": "special cakes custom cake design 10",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/11.jpeg",
+        "title": "special cakes · 11",
+        "alt": "special cakes custom cake design 11",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/12.jpeg",
+        "title": "special cakes · 12",
+        "alt": "special cakes custom cake design 12",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/13.jpeg",
+        "title": "special cakes · 13",
+        "alt": "special cakes custom cake design 13",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/14.jpeg",
+        "title": "special cakes · 14",
+        "alt": "special cakes custom cake design 14",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/15.jpeg",
+        "title": "special cakes · 15",
+        "alt": "special cakes custom cake design 15",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/16.jpeg",
+        "title": "special cakes · 16",
+        "alt": "special cakes custom cake design 16",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/17.jpeg",
+        "title": "special cakes · 17",
+        "alt": "special cakes custom cake design 17",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/18.jpeg",
+        "title": "special cakes · 18",
+        "alt": "special cakes custom cake design 18",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/19.jpeg",
+        "title": "special cakes · 19",
+        "alt": "special cakes custom cake design 19",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/special-cakes/20.jpeg",
+        "title": "special cakes · 20",
+        "alt": "special cakes custom cake design 20",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      }
+    ]
+  },
+  {
+    "id": "engagement",
+    "name": "engagement",
+    "items": [
+      {
+        "src": "/assets/images/collections/engagement/white-gold-floral-monogram.jpeg",
+        "title": "Three-tier white and gold floral monogram cake",
+        "alt": "Three-tier white and gold floral monogram cake",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/01.jpeg",
+        "title": "engagement · 01",
+        "alt": "engagement custom cake design 1",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/02.jpeg",
+        "title": "engagement · 02",
+        "alt": "engagement custom cake design 2",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/03.jpeg",
+        "title": "engagement · 03",
+        "alt": "engagement custom cake design 3",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/04.jpeg",
+        "title": "engagement · 04",
+        "alt": "engagement custom cake design 4",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/05.jpeg",
+        "title": "engagement · 05",
+        "alt": "engagement custom cake design 5",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/06.jpeg",
+        "title": "engagement · 06",
+        "alt": "engagement custom cake design 6",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/07.jpeg",
+        "title": "engagement · 07",
+        "alt": "engagement custom cake design 7",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/08.jpeg",
+        "title": "engagement · 08",
+        "alt": "engagement custom cake design 8",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/09.jpeg",
+        "title": "engagement · 09",
+        "alt": "engagement custom cake design 9",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/10.jpeg",
+        "title": "engagement · 10",
+        "alt": "engagement custom cake design 10",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/11.jpeg",
+        "title": "engagement · 11",
+        "alt": "engagement custom cake design 11",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/12.jpeg",
+        "title": "engagement · 12",
+        "alt": "engagement custom cake design 12",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/13.jpeg",
+        "title": "engagement · 13",
+        "alt": "engagement custom cake design 13",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/14.jpeg",
+        "title": "engagement · 14",
+        "alt": "engagement custom cake design 14",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/15.jpeg",
+        "title": "engagement · 15",
+        "alt": "engagement custom cake design 15",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/16.jpeg",
+        "title": "engagement · 16",
+        "alt": "engagement custom cake design 16",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/17.jpeg",
+        "title": "engagement · 17",
+        "alt": "engagement custom cake design 17",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/18.jpeg",
+        "title": "engagement · 18",
+        "alt": "engagement custom cake design 18",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/engagement/19.jpeg",
+        "title": "engagement · 19",
+        "alt": "engagement custom cake design 19",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      }
+    ]
+  },
+  {
+    "id": "bride-to-be",
+    "name": "bride to be",
+    "items": [
+      {
+        "src": "/assets/images/collections/bride-to-be/purple-gown-bride.jpeg",
+        "title": "White bride-to-be cake with purple gown and pearl details",
+        "alt": "White bride-to-be cake with purple gown and pearl details",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bride-to-be/01.jpeg",
+        "title": "bride to be · 01",
+        "alt": "bride to be custom cake design 1",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bride-to-be/02.jpeg",
+        "title": "bride to be · 02",
+        "alt": "bride to be custom cake design 2",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bride-to-be/03.jpeg",
+        "title": "bride to be · 03",
+        "alt": "bride to be custom cake design 3",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bride-to-be/04.jpeg",
+        "title": "bride to be · 04",
+        "alt": "bride to be custom cake design 4",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      },
+      {
+        "src": "/assets/images/collections/bride-to-be/05.jpeg",
+        "title": "bride to be · 05",
+        "alt": "bride to be custom cake design 5",
+        "caption": "Homemade by BAKE BYTE · Fully customizable"
+      }
+    ]
+  }
+]
