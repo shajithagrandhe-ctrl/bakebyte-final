@@ -5,7 +5,6 @@ import { CakeInquiry } from "@/components/cake-inquiry";
 import { CakeCollections } from "@/components/cake-collections";
 import { BestDesignsStream } from "@/components/best-designs-stream";
 import ProcessStepStack from "@/components/process-step-stack";
-import TimelineBlock01 from "@/components/ui/timeline-01";
 import PageTileTransition from "@/components/page-tile-transition";
 import { initMotionSystem } from "./motion-system";
 import "./tailwind.css";
@@ -23,9 +22,6 @@ createRoot(tileHost).render(<PageTileTransition />);
 const streamRoot = document.querySelector("#best-designs-stream-root");
 if (streamRoot) createRoot(streamRoot).render(<BestDesignsStream />);
 
-const timelineRoot = document.querySelector("#home-timeline-root");
-if (timelineRoot) createRoot(timelineRoot).render(<TimelineBlock01 />);
-
 const stepStackRoot = document.querySelector("#step-stack-root");
 if (stepStackRoot) createRoot(stepStackRoot).render(<ProcessStepStack />);
 
@@ -38,8 +34,21 @@ if (collections) createRoot(collections).render(<CakeCollections />);
 const inquiry = document.querySelector("#inquiry-root");
 if (inquiry) createRoot(inquiry).render(<CakeInquiry />);
 
+const announcement = document.querySelector<HTMLElement>(".order-announcement");
+const announcementToggle = document.querySelector<HTMLButtonElement>(".announcement-toggle");
+const toggleAnnouncement = () => {
+  const paused = announcement?.classList.toggle("is-paused") ?? false;
+  announcementToggle?.setAttribute("aria-pressed", String(paused));
+  announcementToggle?.setAttribute("aria-label", `${paused ? "Resume" : "Pause"} scrolling announcement`);
+  if (announcementToggle) announcementToggle.textContent = paused ? "Play" : "Pause";
+};
+announcementToggle?.addEventListener("click", toggleAnnouncement);
+
 const cleanupMotion = initMotionSystem();
 
 window.addEventListener("pagehide", (event) => {
-  if (!event.persisted) cleanupMotion();
+  if (!event.persisted) {
+    cleanupMotion();
+    announcementToggle?.removeEventListener("click", toggleAnnouncement);
+  }
 });

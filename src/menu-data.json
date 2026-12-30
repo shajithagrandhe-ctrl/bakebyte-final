@@ -1,0 +1,11 @@
+[
+  {"id":"cakes","name":"Cakes","note":"Little moments to grand celebrations.","items":["Bento cakes (mini cakes)","Celebration cakes","Premium buttercream pastry cake"]},
+  {"id":"tea-cakes","name":"Tea cakes","note":"A slice to slow down with.","items":["Marble cake","Carrot cake","Banana walnut","Berry crumble"]},
+  {"id":"cake-flavours","name":"Cake flavours","note":"Choose a favourite. Make it your own.","items":["Butterscotch","Mocha chocolate","Signature Belgium chocolate","Lotus Biscoff","Strawberry","Raspberry","Mixed fruit","Ferrero Rocher & Nutella","Crunch biscuit caramel","Coffee toffee","Classic mango","Classic vanilla","Classic pineapple"]},
+  {"id":"brownies","name":"Brownies","note":"From a single indulgence to a celebration tower.","items":["Fudge brownies","Walnut brownies","Ferrero & hazelnut brownies","Classic cakey chocolate brownies","Brownie tower","Brownie tub"]},
+  {"id":"table-add-ons","name":"Add-ons for the table","note":"Small treats for a beautiful dessert spread.","items":["Cake pops","Cakesicles","Mini shots","Mini tarts","Rice crispy marshmallow","Donuts"]},
+  {"id":"cheesecakes","name":"Cheesecakes","note":"Choose baked or set, then pick your flavour.","items":["Baked cheesecakes","Set cheesecakes"],"flavours":["Blueberry","Nutella","Raspberry","Strawberry","Mixed fruit"]},
+  {"id":"desserts","name":"Desserts & treats","note":"Something sweet, just the way you like it.","items":["Tiramisu","Customised desserts","Waffles","Chocolate bowl"]},
+  {"id":"savouries","name":"Savouries","note":"A little savoury alongside the sweet.","items":["Korean buns","Korean cream cheese buns","Burger buns","Burgers","Pizza","Savoury tart"]},
+  {"id":"cookies","name":"Cookies","note":"For sharing, gifting, or keeping all to yourself.","items":["Butter cookies","Signature chocolate chip","Double chocolate","Red velvet & white chocolate","Cashew cookies","Dark chocolate raspberry","Oats jaggery raisin","Brookies","Vrookies","Cookie tins"]}
+]

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>How it works | BAKE BYTE</title>
-  <meta name="description" content="undefined">
+  <title>About the Chef | BAKE BYTE</title>
+  <meta name="description" content="Meet the maker behind BAKE BYTE’s custom bakes and treats in Ongole.">
   <meta name="theme-color" content="#f7f3ec">
   <script>(function(){var d=document.documentElement,r=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r)d.classList.add('js');try{if(!r&&sessionStorage.getItem('bakebyte-tile-transition')){d.classList.add('is-tile-entering');}else if(!r&&false&&!sessionStorage.getItem('bakebyte-arc-splash-v1')){d.classList.add('is-splash-pending');}}catch(e){}})();</script>
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -14,14 +14,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/beige.css?v=2">
-  <link rel="stylesheet" href="assets/ui/app.css?v=7">
+  <link rel="stylesheet" href="assets/ui/app.css?v=8">
+  <link rel="stylesheet" href="css/menu-and-chef.css?v=1">
   
-  <script type="module" src="assets/ui/app.js?v=7"></script>
+  <script type="module" src="assets/ui/app.js?v=8"></script>
 </head>
-<body class="is-step-stack-page">
+<body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
+    <div class="order-announcement" aria-label="Bulk and event orders">
+      <div class="announcement-window">
+        <div class="announcement-track">
+          <span>Bulk &amp; event orders welcome — let’s make your next celebration delicious.</span>
+          <span aria-hidden="true">Bulk &amp; event orders welcome — let’s make your next celebration delicious.</span>
+        </div>
+      </div>
+      <button type="button" class="announcement-toggle" aria-pressed="false" aria-label="Pause scrolling announcement">Pause</button>
+    </div>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="BAKE BYTE home">
         <img class="brand-logo" src="assets/images/branding/logo-mark.png" width="40" height="40" alt="">
@@ -31,7 +41,8 @@
       <nav class="nav" id="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="cake-gallery.html">Cake gallery</a>
-        <a href="how-it-works.html" aria-current="page">How it works</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html" aria-current="page">About the Chef</a>
         <a href="customization.html" class="nav-cta">Plan a cake</a>
       </nav>
     </div>
@@ -39,8 +50,28 @@
 
   <main id="main">
     
-  <div id="step-stack-root"></div>
-
+  <section class="container page-intro">
+    <span class="badge">About the Chef</span>
+    <h1>The hands behind<br>your happy moments.</h1>
+    <p>A little introduction to the person behind BAKE BYTE.</p>
+  </section>
+  <section class="container chef-story" aria-labelledby="chef-story-title">
+    <div class="chef-placeholder">
+      <img src="assets/images/branding/logo-mark.png" width="100" height="102" alt="BAKE BYTE">
+      <p>A face behind every bake.</p>
+      <small>Chef portrait coming soon</small>
+    </div>
+    <div class="chef-copy">
+      <p class="demo-note">Demo biography · This introduction is sample copy and will be updated with the chef’s name, story, and photograph.</p>
+      <h2 id="chef-story-title">Made with care.<br>Finished with a personal touch.</h2>
+      <!-- Demo biography: replace these paragraphs with the chef's approved story. -->
+      <p>“For me, baking begins with a moment worth celebrating. A birthday, a gathering, or a little everyday treat — each one deserves something thoughtful.”</p>
+      <p>“My favourite part is bringing an idea to the table: choosing flavours, exploring colours, and adding the small details that make a bake feel personal.”</p>
+      <p>“Through BAKE BYTE, I hope to share a little warmth with every celebration, one custom bake at a time.”</p>
+      <div class="chef-signature">With love, the BAKE BYTE kitchen</div>
+      <a class="text-link" href="menu.html">Explore the menu →</a>
+    </div>
+  </section>
   </main>
 
   <footer class="site-footer">
@@ -59,7 +90,8 @@
           <nav class="footer-links" aria-label="Footer navigation">
             <a href="index.html">Home</a>
             <a href="cake-gallery.html">Cake gallery</a>
-            <a href="how-it-works.html">How it works</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About the Chef</a>
             <a href="customization.html">Plan a cake</a>
           </nav>
         </div>

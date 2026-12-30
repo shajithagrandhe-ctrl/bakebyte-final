@@ -26,12 +26,18 @@ Dependencies and configuration are already installed; there is no need to run a 
 ## Pages
 
 - index.html: hero, real featured cake designs, inquiry CTA
-- how-it-works.html: illustrative baking, decorating and packing process
+- about.html: About the Chef, with clearly marked demo biography and a portrait placeholder
+- how-it-works.html: compatibility route showing About the Chef
 - cake-gallery.html: sticky React gallery with five enhanced Reel thumbnails and two newer Instagram photos, all linking to their originals
 - customization.html: guided three-step inquiry, validation, review, balloon launch and explicit WhatsApp link
-- contact.html, about.html, menu.html: matching routes kept for old links
+- menu.html: menu from the supplied menu card and additional requested treats
+- contact.html: guided inquiry route kept for old links
 - faq.html: ordering questions
 - privacy.html: actual form, storage and third-party data handling
+
+## Editing the menu and chef introduction
+
+Menu items are in `src/menu-data.json`. Chef demo copy and the homepage introduction are in `scripts/page-sections.mjs`. Shared navigation and the scrolling bulk/event-order announcement are in `scripts/generate-beige-pages.mjs`; their styles are in `css/menu-and-chef.css`. After changing the data or page templates, run `node scripts/generate-beige-pages.mjs`, then `npm run build`.
 
 ## Inquiry
 

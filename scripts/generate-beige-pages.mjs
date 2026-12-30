@@ -1,5 +1,6 @@
 import { writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import { MENU_MAIN, CHEF_MAIN, CHEF_TEASER } from "./page-sections.mjs";
 
 const root = process.cwd();
 
@@ -26,7 +27,7 @@ const SPLASH_HTML = `
     <button type="button" class="splash-skip">Skip</button>
   </div>`;
 
-function renderPage({ active, title, description, main, bodyClass = "", needsInquiryScript = false, includeSplash = false }) {
+function renderPage({ active, title, desc: description, main, bodyClass = "", needsInquiryScript = false, includeSplash = false }) {
   const navLink = (href, label, cls = "") =>
     `<a href="${href}"${cls ? ` class="${cls}"` : ""}${active === href ? ' aria-current="page"' : ""}>${label}</a>`;
 
@@ -46,14 +47,24 @@ function renderPage({ active, title, description, main, bodyClass = "", needsInq
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/beige.css?v=2">
-  <link rel="stylesheet" href="assets/ui/app.css?v=7">
+  <link rel="stylesheet" href="assets/ui/app.css?v=8">
+  <link rel="stylesheet" href="css/menu-and-chef.css?v=1">
   ${needsInquiryScript ? '<script src="js/inquiry.js" defer></script>' : ""}
-  <script type="module" src="assets/ui/app.js?v=7"></script>
+  <script type="module" src="assets/ui/app.js?v=8"></script>
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ""}>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
+    <div class="order-announcement" aria-label="Bulk and event orders">
+      <div class="announcement-window">
+        <div class="announcement-track">
+          <span>Bulk &amp; event orders welcome — let’s make your next celebration delicious.</span>
+          <span aria-hidden="true">Bulk &amp; event orders welcome — let’s make your next celebration delicious.</span>
+        </div>
+      </div>
+      <button type="button" class="announcement-toggle" aria-pressed="false" aria-label="Pause scrolling announcement">Pause</button>
+    </div>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="BAKE BYTE home">
         <img class="brand-logo" src="assets/images/branding/logo-mark.png" width="40" height="40" alt="">
@@ -63,7 +74,8 @@ function renderPage({ active, title, description, main, bodyClass = "", needsInq
       <nav class="nav" id="site-nav" aria-label="Main navigation">
         ${navLink("index.html", "Home")}
         ${navLink("cake-gallery.html", "Cake gallery")}
-        ${navLink("how-it-works.html", "How it works")}
+        ${navLink("menu.html", "Menu")}
+        ${navLink("about.html", "About the Chef")}
         ${navLink("customization.html", "Plan a cake", "nav-cta")}
       </nav>
     </div>
@@ -89,7 +101,8 @@ function renderPage({ active, title, description, main, bodyClass = "", needsInq
           <nav class="footer-links" aria-label="Footer navigation">
             <a href="index.html">Home</a>
             <a href="cake-gallery.html">Cake gallery</a>
-            <a href="how-it-works.html">How it works</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About the Chef</a>
             <a href="customization.html">Plan a cake</a>
           </nav>
         </div>
@@ -156,7 +169,7 @@ const HOME_MAIN = `
     <div id="best-designs-stream-root"></div>
   </section>
 
-  <div id="home-timeline-root"></div>
+  ${CHEF_TEASER}
 
   <section class="section section-alt" id="faqs">
     <div class="container faq-centered">
@@ -228,10 +241,6 @@ const GALLERY_MAIN = `
   </section>
 `;
 
-const PROCESS_MAIN = `
-  <div id="step-stack-root"></div>
-`;
-
 const CUSTOMIZATION_MAIN = `
   <section class="container page-intro" style="padding-bottom: 24px">
     <span class="badge" data-reveal>Plan a cake</span>
@@ -274,13 +283,13 @@ const PRIVACY_MAIN = `
 
 const PAGES = [
   { file: "index.html", active: "index.html", title: "Custom homemade cakes", desc: "Fully customized homemade cakes in Ongole. Preorder at least 24 hours ahead. Pickup only.", main: HOME_MAIN, bodyClass: "is-family-home", includeSplash: true },
-  { file: "cake-gallery.html", active: "cake-gallery.html", title: "Cake gallery", desc: "Explore 83 homemade custom cake designs by occasion from BAKE BYTE Ongole.", main: GALLERY_MAIN },
-  { file: "how-it-works.html", active: "how-it-works.html", title: "How it works", desc: "See how BAKE BYTE bakes, decorates, and packs your custom homemade cake for pickup in Ongole.", main: PROCESS_MAIN, bodyClass: "is-step-stack-page" },
+  { file: "cake-gallery.html", active: "cake-gallery.html", title: "Cake gallery", desc: "Explore 113 homemade custom cake designs by occasion from BAKE BYTE Ongole.", main: GALLERY_MAIN },
+  { file: "how-it-works.html", active: "about.html", title: "About the Chef", desc: "Meet the maker behind BAKE BYTE’s custom bakes and treats in Ongole.", main: CHEF_MAIN },
   { file: "customization.html", active: "customization.html", title: "Plan a cake", desc: "Plan your custom homemade cake with BAKE BYTE’s guided three-step WhatsApp inquiry brief.", main: CUSTOMIZATION_MAIN, needsInquiryScript: true },
   { file: "privacy.html", active: "privacy.html", title: "Privacy policy", desc: "How BAKE BYTE handles your cake inquiry and WhatsApp handoff.", main: PRIVACY_MAIN },
   // Keep legacy routes aligned with the clean beige shell so no external bookmark breaks
-  { file: "menu.html", active: "cake-gallery.html", title: "Cake gallery", desc: "Explore 83 homemade custom cake designs by occasion from BAKE BYTE Ongole.", main: GALLERY_MAIN },
-  { file: "about.html", active: "how-it-works.html", title: "How it works", desc: "See how BAKE BYTE bakes, decorates, and packs your custom homemade cake for pickup in Ongole.", main: PROCESS_MAIN, bodyClass: "is-step-stack-page" },
+  { file: "menu.html", active: "menu.html", title: "Menu", desc: "Explore cakes, brownies, cheesecakes, cookies, desserts, and savouries. Custom bakes, bulk orders, and event treats from BAKE BYTE Ongole.", main: MENU_MAIN },
+  { file: "about.html", active: "about.html", title: "About the Chef", desc: "Meet the maker behind BAKE BYTE’s custom bakes and treats in Ongole.", main: CHEF_MAIN },
   { file: "faq.html", active: "index.html", title: "FAQs", desc: "Answers about 24-hour notice, pickup only, customization pricing, and how to order from BAKE BYTE.", main: HOME_MAIN, bodyClass: "is-family-home" },
   { file: "contact.html", active: "customization.html", title: "Plan a cake", desc: "Plan your custom homemade cake with BAKE BYTE’s guided three-step WhatsApp inquiry brief.", main: CUSTOMIZATION_MAIN, needsInquiryScript: true },
 ];

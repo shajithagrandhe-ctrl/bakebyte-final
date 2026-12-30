@@ -8,11 +8,11 @@ const TRANSITION_KEY = "bakebyte-tile-transition";
 const PAGE_LABELS: Record<string, string> = {
   "index.html": "Home",
   "cake-gallery.html": "Cake Gallery",
-  "how-it-works.html": "How It Works",
+  "how-it-works.html": "About the Chef",
   "customization.html": "Plan a Cake",
   "privacy.html": "Privacy",
-  "menu.html": "Cake Gallery",
-  "about.html": "How It Works",
+  "menu.html": "Menu",
+  "about.html": "About the Chef",
   "faq.html": "FAQs",
   "contact.html": "Plan a Cake",
 };
