@@ -47,10 +47,10 @@ function renderPage({ active, title, desc: description, main, bodyClass = "", ne
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/beige.css?v=2">
-  <link rel="stylesheet" href="assets/ui/app.css?v=8">
-  <link rel="stylesheet" href="css/menu-and-chef.css?v=1">
+  <link rel="stylesheet" href="assets/ui/app.css?v=9">
+  <link rel="stylesheet" href="css/menu-and-chef.css?v=2">
   ${needsInquiryScript ? '<script src="js/inquiry.js" defer></script>' : ""}
-  <script type="module" src="assets/ui/app.js?v=8"></script>
+  <script type="module" src="assets/ui/app.js?v=9"></script>
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ""}>
   <a class="skip" href="#main">Skip to content</a>
@@ -149,12 +149,11 @@ const HOME_MAIN = `
       <h1 class="masked-reveal" data-masked-reveal>Your favorite homemade cakes.</h1>
       <p class="family-sub" data-reveal data-reveal-delay="0.1">Fully customized celebration cakes baked fresh to order in Ongole. Designing your dream cake has never been so simple.</p>
       <div class="family-actions" data-reveal data-reveal-delay="0.16">
-        <a class="family-pill family-pill--dark" href="customization.html" data-magnetic>Plan a cake</a>
-        <a class="family-pill family-pill--light" href="cake-gallery.html" data-magnetic>Explore cake gallery</a>
+        <a class="family-pill family-pill--dark" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer" data-magnetic>Place order</a>
+        <a class="family-pill family-pill--light" href="https://www.instagram.com/bake.byte_ongole/" target="_blank" rel="noopener noreferrer" data-magnetic>Reviews</a>
       </div>
       <div class="family-meta-row" data-reveal data-reveal-delay="0.22">
-        <span>24 hours’ notice</span>
-        <span>Pickup only in Ongole</span>
+        <span>Place your order 24 hours prior.</span>
         <span>Call <a href="tel:+918008823037">8008823037</a></span>
       </div>
       <div class="family-mobile-strip" aria-hidden="true">
@@ -192,12 +191,12 @@ const HOME_MAIN = `
           <div class="faq-answer">Orders are pickup only in Ongole. Collection timing and location details are shared directly by the owner when you discuss your order.</div>
         </details>
         <details class="faq-item">
-          <summary>How does the Plan a cake form work?</summary>
-          <div class="faq-answer">Our guided 3-step form gathers your pickup date, servings, flavor, design idea, and budget, then prepares a WhatsApp message for you to review and send. It never confirms an order automatically.</div>
+          <summary>How do I place an order?</summary>
+          <div class="faq-answer">Select Place order to open WhatsApp and chat directly with BAKE BYTE. Share your celebration date, servings, flavour, and design ideas. The owner will confirm availability, pricing, and pickup details.</div>
         </details>
         <details class="faq-item">
           <summary>Can I send my own cake design or photo?</summary>
-          <div class="faq-answer">Yes. Paste a reference link in the form or share photos directly inside the WhatsApp chat with the owner.</div>
+          <div class="faq-answer">Yes. Share your reference links or photos directly in the WhatsApp chat with the owner.</div>
         </details>
       </div>
     </div>
@@ -211,7 +210,7 @@ const HOME_MAIN = `
         <p>Share your celebration date, servings, flavor, and design idea. The owner replies personally on WhatsApp.</p>
         <div class="family-actions" style="padding-top: 10px">
           <a class="family-pill family-pill--dark" href="customization.html" data-magnetic>Plan a cake</a>
-          <a class="family-pill family-pill--light" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+          <a class="family-pill family-pill--light" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Place order</a>
         </div>
       </div>
     </div>
@@ -222,7 +221,7 @@ const GALLERY_MAIN = `
   <section class="container page-intro">
     <span class="badge" data-reveal>Cake gallery</span>
     <h1 class="masked-reveal" data-masked-reveal>Every design, grouped by occasion.</h1>
-    <p data-reveal data-reveal-delay="0.08">Explore 113 real homemade creations across birthdays, engagements, bridal showers, and baby showers. Click any photo to inspect it closely.</p>
+    <p data-reveal data-reveal-delay="0.08">Explore real homemade creations across birthdays, engagements, bridal showers, and baby showers. Click any photo to inspect it closely.</p>
   </section>
   <section class="container">
     <div id="collections-root"></div>
@@ -247,13 +246,12 @@ const CUSTOMIZATION_MAIN = `
     <h1 class="masked-reveal" data-masked-reveal>Tell us about your celebration.</h1>
   </section>
   <section class="container inquiry-shell">
-    <div id="inquiry-root" style="min-height: 460px">
+    <div id="inquiry-root">
       <noscript>
         <div class="module-cell" style="border:1px solid var(--rule);border-radius:14px">
           <h2>Plan your custom cake.</h2>
-          <p>Share your pickup date, servings, flavor, design, and approximate budget with the owner.</p>
           <div class="actions actions--left">
-            <a class="btn btn-accent" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+            <a class="btn btn-accent" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Place order</a>
           </div>
         </div>
       </noscript>
@@ -265,16 +263,16 @@ const PRIVACY_MAIN = `
   <section class="container page-intro">
     <span class="badge">Legal</span>
     <h1>Privacy policy</h1>
-    <p>Last updated: 28 December 2026.</p>
+    <p>Last updated: 31 December 2026.</p>
   </section>
   <section class="container prose">
     <p>This page explains how this website handles your cake inquiry. For questions, contact BAKE BYTE at <a href="tel:+918008823037">8008823037</a>.</p>
     <h2>Your cake details</h2>
-    <p>The inquiry asks for your event and pickup date, servings, flavor, design idea, and budget. These details stay in this page while you complete the form. The site does not save your inquiry to a website database.</p>
+    <p>This website does not collect cake order details through a form or save them to a website database. You can share your event date, servings, flavour, design ideas, and budget directly with the owner on WhatsApp.</p>
     <h2>Continuing to WhatsApp</h2>
-    <p>Opening WhatsApp passes your cake details in a prepared message to WhatsApp. You review and send it yourself. BAKE BYTE receives the details you choose to send and the contact information shown by WhatsApp, to discuss availability, design, pricing, and pickup.</p>
+    <p>Selecting Place order opens a WhatsApp chat with BAKE BYTE. No message is sent automatically. BAKE BYTE receives the details you choose to send and the contact information shown by WhatsApp, to discuss availability, design, pricing, and pickup.</p>
     <h2>Storage and technical information</h2>
-    <p>The website uses session storage only to remember that the intro animation has played in the current browser tab. It does not store form details there or add advertising trackers or analytics. Fonts are requested from Google Fonts.</p>
+    <p>The website uses session storage only to remember that the intro animation has played in the current browser tab. It does not store order details there or add advertising trackers or analytics. Fonts are requested from Google Fonts.</p>
     <h2>Instagram and other services</h2>
     <p>Cake thumbnails are stored locally. Selecting an Instagram link opens Instagram, where its own privacy practices apply. WhatsApp also has its own privacy practices.</p>
     <p><a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">WhatsApp privacy policy</a> · <a href="https://privacycenter.instagram.com/policy/" target="_blank" rel="noopener noreferrer">Instagram privacy policy</a></p>
@@ -283,15 +281,15 @@ const PRIVACY_MAIN = `
 
 const PAGES = [
   { file: "index.html", active: "index.html", title: "Custom homemade cakes", desc: "Fully customized homemade cakes in Ongole. Preorder at least 24 hours ahead. Pickup only.", main: HOME_MAIN, bodyClass: "is-family-home", includeSplash: true },
-  { file: "cake-gallery.html", active: "cake-gallery.html", title: "Cake gallery", desc: "Explore 113 homemade custom cake designs by occasion from BAKE BYTE Ongole.", main: GALLERY_MAIN },
+  { file: "cake-gallery.html", active: "cake-gallery.html", title: "Cake gallery", desc: "Explore homemade custom cake designs by occasion from BAKE BYTE Ongole.", main: GALLERY_MAIN },
   { file: "how-it-works.html", active: "about.html", title: "About the Chef", desc: "Meet the maker behind BAKE BYTE’s custom bakes and treats in Ongole.", main: CHEF_MAIN },
-  { file: "customization.html", active: "customization.html", title: "Plan a cake", desc: "Plan your custom homemade cake with BAKE BYTE’s guided three-step WhatsApp inquiry brief.", main: CUSTOMIZATION_MAIN, needsInquiryScript: true },
+  { file: "customization.html", active: "customization.html", title: "Plan a cake", desc: "Place your custom cake order directly with BAKE BYTE on WhatsApp.", main: CUSTOMIZATION_MAIN },
   { file: "privacy.html", active: "privacy.html", title: "Privacy policy", desc: "How BAKE BYTE handles your cake inquiry and WhatsApp handoff.", main: PRIVACY_MAIN },
   // Keep legacy routes aligned with the clean beige shell so no external bookmark breaks
   { file: "menu.html", active: "menu.html", title: "Menu", desc: "Explore cakes, brownies, cheesecakes, cookies, desserts, and savouries. Custom bakes, bulk orders, and event treats from BAKE BYTE Ongole.", main: MENU_MAIN },
   { file: "about.html", active: "about.html", title: "About the Chef", desc: "Meet the maker behind BAKE BYTE’s custom bakes and treats in Ongole.", main: CHEF_MAIN },
   { file: "faq.html", active: "index.html", title: "FAQs", desc: "Answers about 24-hour notice, pickup only, customization pricing, and how to order from BAKE BYTE.", main: HOME_MAIN, bodyClass: "is-family-home" },
-  { file: "contact.html", active: "customization.html", title: "Plan a cake", desc: "Plan your custom homemade cake with BAKE BYTE’s guided three-step WhatsApp inquiry brief.", main: CUSTOMIZATION_MAIN, needsInquiryScript: true },
+  { file: "contact.html", active: "customization.html", title: "Plan a cake", desc: "Place your custom cake order directly with BAKE BYTE on WhatsApp.", main: CUSTOMIZATION_MAIN },
 ];
 
 for (const p of PAGES) {

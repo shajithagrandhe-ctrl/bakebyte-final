@@ -46,7 +46,7 @@ export function BestDesignsStream() {
           </p>
           <div className="family-actions" style={{ paddingTop: "8px" }}>
             <a className="family-pill family-pill--dark" href="cake-gallery.html">
-              See all 97 designs
+              View cake gallery
             </a>
             <a
               className="family-pill family-pill--light"

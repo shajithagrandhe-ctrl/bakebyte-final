@@ -20,7 +20,6 @@ export function CakeCollections() {
         >
           <div className="collection-heading">
             <h2 id={`${category.id}-title`}>{category.name}</h2>
-            <p>{category.items.length} designs · Select a photo to inspect</p>
           </div>
           <MorphGallery items={category.items} tint="#382116" duration={0.85} />
         </section>

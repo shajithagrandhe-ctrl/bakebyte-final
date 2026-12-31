@@ -12,8 +12,6 @@ html { scroll-padding-top: calc(var(--nav-h) + var(--announcement-h) + 24px); }
 .menu-intro { padding-bottom: 36px; }
 .menu-intro h1 { max-width: 840px; }
 .menu-kicker { color: var(--accent-deep); font-weight: 600; }
-.menu-jump-links { display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 22px 0; border-block: 1px solid var(--rule); }
-.menu-jump-links a { color: var(--ink-2); font-size: 13px; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 .bakery-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 7vw, 100px); padding-block: 16px 72px; align-items: start; }
 .bakery-menu-group { padding-block: 32px; border-bottom: 1px solid var(--rule); scroll-margin-top: calc(var(--nav-h) + var(--announcement-h) + 28px); }
 .bakery-menu-group h2 { margin: 0 0 8px; font-size: clamp(26px, 3vw, 34px); }
@@ -32,7 +30,6 @@ html { scroll-padding-top: calc(var(--nav-h) + var(--announcement-h) + 24px); }
 .chef-placeholder small { display: block; margin-top: 12px; color: var(--muted); }
 .chef-copy h2 { margin-top: 0; font-size: clamp(30px, 4vw, 46px); }
 .chef-copy p { color: var(--ink-2); }
-.demo-note { border-left: 2px solid var(--accent); padding-left: 16px; font-size: 13px; }
 .chef-signature { margin: 30px 0; font: italic 26px var(--font-display); }
 .chef-teaser { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: center; padding-block: 64px; border-block: 1px solid var(--rule); }
 .chef-teaser h2 { margin-block: 16px; max-width: 680px; }
@@ -53,7 +50,6 @@ html { scroll-padding-top: calc(var(--nav-h) + var(--announcement-h) + 24px); }
   .chef-placeholder { min-height: 300px; }
   .chef-teaser { gap: 12px; padding-block: 48px; }
   .chef-teaser > a { justify-self: start; }
-  .menu-jump-links { gap: 12px 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .announcement-track { animation: none; width: 100%; }
@@ -64,3 +60,8 @@ html { scroll-padding-top: calc(var(--nav-h) + var(--announcement-h) + 24px); }
 @media (max-width: 720px) and (prefers-reduced-motion: reduce) {
   :root { --announcement-h: 56px; }
 }
+
+.cake-studio--direct { grid-template-columns: minmax(0, 1fr); max-width: 780px; margin-inline: auto; }
+.cake-studio--direct .studio-intro { border: 0; }
+.cake-studio--direct .studio-intro h2 { margin: 0; font-family: var(--font-display); font-size: clamp(2rem, 3.2vw, 2.9rem); font-weight: 500; line-height: 1.08; }
+.cake-studio--direct .btn { align-self: flex-start; }

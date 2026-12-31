@@ -26,14 +26,14 @@ Dependencies and configuration are already installed; there is no need to run a 
 ## Pages
 
 - index.html: hero, real featured cake designs, inquiry CTA
-- about.html: About the Chef, with clearly marked demo biography and a portrait placeholder
+- about.html: About the Chef, with editable sample biography and a portrait placeholder
 - how-it-works.html: compatibility route showing About the Chef
 - cake-gallery.html: sticky React gallery with five enhanced Reel thumbnails and two newer Instagram photos, all linking to their originals
-- customization.html: guided three-step inquiry, validation, review, balloon launch and explicit WhatsApp link
+- customization.html: direct WhatsApp order button and ordering information
 - menu.html: menu from the supplied menu card and additional requested treats
-- contact.html: guided inquiry route kept for old links
+- contact.html: direct WhatsApp ordering route kept for old links
 - faq.html: ordering questions
-- privacy.html: actual form, storage and third-party data handling
+- privacy.html: storage and third-party data handling
 
 ## Editing the menu and chef introduction
 
@@ -41,7 +41,7 @@ Menu items are in `src/menu-data.json`. Chef demo copy and the homepage introduc
 
 ## Inquiry
 
-Customers share event/pickup date and time, servings, flavor, design idea and approximate INR budget. Dates must be at least 24 hours ahead. The browser opens a composed WhatsApp message addressed to +918008823037. No message is sent automatically and no order is booked. Details stay in the page until the customer continues to WhatsApp.
+Place order opens a direct WhatsApp chat with +918008823037. The website has no order form. Customers share their celebration details in WhatsApp, and the owner confirms availability, pricing, and pickup. No message is sent automatically.
 
 ## Assets
 

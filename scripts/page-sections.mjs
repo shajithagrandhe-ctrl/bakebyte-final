@@ -12,9 +12,6 @@ export const MENU_MAIN = `
     <p class="menu-kicker">Everything is customisable to your requirements.</p>
   </section>
   <div class="container">
-    <nav class="menu-jump-links" aria-label="Menu sections">
-      ${menu.map((group) => `<a href="#${group.id}">${escape(group.name)}</a>`).join("\n      ")}
-    </nav>
     <div class="bakery-menu">
       ${menu.map((group) => `<section class="bakery-menu-group" id="${group.id}" aria-labelledby="${group.id}-title">
         <h2 id="${group.id}-title">${escape(group.name)}</h2>
@@ -28,7 +25,7 @@ export const MENU_MAIN = `
       <h2>A small treat or a whole celebration table?</h2>
       <p>We welcome bulk and event orders. Share your date, guest count, favourite treats, and theme on WhatsApp to discuss customisation, pricing, and availability.</p>
       <p>Pickup in Ongole. Please allow at least 24 hours for custom orders and enquire early for larger events.</p>
-      <a class="btn btn-accent" href="https://wa.me/918008823037?text=Hi%20BAKE%20BYTE!%20I%27d%20like%20to%20enquire%20about%20your%20menu%20and%20event%20orders." target="_blank" rel="noopener noreferrer">Discuss your order ↗</a>
+      <a class="btn btn-accent" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Place order</a>
     </section>
   </div>`;
 
@@ -45,7 +42,6 @@ export const CHEF_MAIN = `
       <small>Chef portrait coming soon</small>
     </div>
     <div class="chef-copy">
-      <p class="demo-note">Demo biography · This introduction is sample copy and will be updated with the chef’s name, story, and photograph.</p>
       <h2 id="chef-story-title">Made with care.<br>Finished with a personal touch.</h2>
       <!-- Demo biography: replace these paragraphs with the chef's approved story. -->
       <p>“For me, baking begins with a moment worth celebrating. A birthday, a gathering, or a little everyday treat — each one deserves something thoughtful.”</p>
