@@ -16100,69 +16100,71 @@ function Mf(e) {
 	t && (e.setAttribute("aria-label", t), e.innerHTML = t.split(/(\s+)/).map((e) => e.trim() ? `<span class="word-mask" aria-hidden="true"><span class="word">${jf(e)}</span></span>` : e).join(""), e.dataset.maskedRevealReady = "true", e.classList.add("is-split"));
 }
 function Nf(e, t, n = !1) {
-	let r = window.matchMedia("(prefers-reduced-motion: reduce)").matches, i = document.querySelector(".brand-logo"), a = document.querySelector(".brand"), o = !1;
+	let r = window.matchMedia("(prefers-reduced-motion: reduce)"), i = r.matches, a = document.querySelector(".brand-logo"), o = document.querySelector(".brand"), s = !1;
 	try {
-		o = !!sessionStorage.getItem(Af);
+		s = !!sessionStorage.getItem(Af);
 	} catch {
-		o = !1;
+		s = !1;
 	}
-	if (r || o && !n) return document.documentElement.classList.remove("is-splash-pending"), e.hidden = !0, t(), () => {};
-	let s = e.querySelector(".splash-logo"), c = e.querySelector(".splash-ring circle.arc"), l = e.querySelectorAll(".splash-word"), u = e.querySelector(".splash-tagline"), d = e.querySelector(".splash-progress > span"), f = e.querySelector(".splash-backdrop"), p = e.querySelector(".splash-skip");
-	if (!s || !i) return document.documentElement.classList.remove("is-splash-pending"), e.hidden = !0, t(), () => {};
-	let m = !1, h = null, g = 0, _ = () => {
-		if (!m) {
-			m = !0, window.clearTimeout(g), h?.kill(), e.hidden = !0, a && q.set(a, { clearProps: "opacity" }), i && q.set(i, { clearProps: "opacity" }), q.set(s, { clearProps: "transform,opacity" }), f && q.set(f, { clearProps: "opacity" });
+	if (i || s && !n) return document.documentElement.classList.remove("is-splash-pending"), e.hidden = !0, t(), () => {};
+	let c = e.querySelector(".splash-logo"), l = e.querySelector(".splash-ring circle.arc"), u = e.querySelectorAll(".splash-word"), d = e.querySelector(".splash-tagline"), f = e.querySelector(".splash-progress > span"), p = e.querySelector(".splash-backdrop"), m = e.querySelector(".splash-skip");
+	if (!c || !a) return document.documentElement.classList.remove("is-splash-pending"), e.hidden = !0, t(), () => {};
+	let h = !1, g = null, _ = 0, v = (e) => {
+		e.matches && y();
+	}, y = () => {
+		if (!h) {
+			h = !0, window.clearTimeout(_), r.removeEventListener("change", v), g?.kill(), e.hidden = !0, o && q.set(o, { clearProps: "opacity" }), a && q.set(a, { clearProps: "opacity" }), q.set(c, { clearProps: "transform,opacity" }), p && q.set(p, { clearProps: "opacity" });
 			try {
 				sessionStorage.setItem(Af, "1");
 			} catch {}
 			document.body.style.overflow = "", t();
 		}
 	};
-	e.hidden = !1, document.documentElement.classList.remove("is-splash-pending"), document.body.style.overflow = "hidden", i && q.set(i, { opacity: 0 }), f && q.set(f, { opacity: 1 }), q.set(s, {
+	r.addEventListener("change", v), e.hidden = !1, document.documentElement.classList.remove("is-splash-pending"), document.body.style.overflow = "hidden", a && q.set(a, { opacity: 0 }), p && q.set(p, { opacity: 1 }), q.set(c, {
 		x: 0,
 		y: 0,
 		scale: .84,
 		opacity: 0,
 		rotation: -3
-	}), q.set(l, {
+	}), q.set(u, {
 		yPercent: 110,
 		opacity: 0
-	}), u && q.set(u, {
+	}), d && q.set(d, {
 		y: 12,
 		opacity: 0
-	}), d && q.set(d, { scaleX: 0 }), p && q.set(p, { opacity: 1 });
-	let v = 465;
-	if (c) {
-		let e = Number(c.getAttribute("r") || 74);
-		v = 2 * Math.PI * e, q.set(c, {
-			strokeDasharray: v,
-			strokeDashoffset: v,
+	}), f && q.set(f, { scaleX: 0 }), m && q.set(m, { opacity: 1 });
+	let b = 465;
+	if (l) {
+		let e = Number(l.getAttribute("r") || 74);
+		b = 2 * Math.PI * e, q.set(l, {
+			strokeDasharray: b,
+			strokeDashoffset: b,
 			opacity: 1
 		});
 	}
-	let y = () => _();
-	p?.addEventListener("click", y), g = window.setTimeout(_, 4800);
-	let b = q.timeline({ onComplete: () => {
-		if (m) return;
-		let e = s.getBoundingClientRect(), t = i.getBoundingClientRect(), n = e.left + e.width / 2, r = e.top + e.height / 2, a = t.left + t.width / 2, o = t.top + t.height / 2, g = a - n, v = o - r, y = t.width / Math.max(e.width, 1), b = g * .12 + 120, x = v * .55, S = q.timeline({ onComplete: _ });
-		h = S, S.to([
-			l,
+	let x = () => y();
+	m?.addEventListener("click", x), _ = window.setTimeout(y, 4800);
+	let S = q.timeline({ onComplete: () => {
+		if (h) return;
+		let e = c.getBoundingClientRect(), t = a.getBoundingClientRect(), n = e.left + e.width / 2, r = e.top + e.height / 2, i = t.left + t.width / 2, o = t.top + t.height / 2, s = i - n, _ = o - r, v = t.width / Math.max(e.width, 1), b = s * .12 + 120, x = _ * .55, S = q.timeline({ onComplete: y });
+		g = S, S.to([
 			u,
-			d?.parentElement,
-			c?.parentElement,
-			p
+			d,
+			f?.parentElement,
+			l?.parentElement,
+			m
 		].filter(Boolean), {
 			opacity: 0,
 			duration: .28,
 			ease: "power2.out"
-		}, 0), f && S.to(f, {
+		}, 0), p && S.to(p, {
 			opacity: 0,
 			duration: .72,
 			ease: "power2.inOut"
-		}, .18), S.to(s, {
+		}, .18), S.to(c, {
 			duration: .92,
 			ease: "power3.inOut",
-			scale: y,
+			scale: v,
 			rotation: 0,
 			motionPath: {
 				path: [
@@ -16175,46 +16177,46 @@ function Nf(e, t, n = !1) {
 						y: x
 					},
 					{
-						x: g,
-						y: v
+						x: s,
+						y: _
 					}
 				],
 				curviness: 1.35,
 				autoRotate: !1
 			}
-		}, .04), S.to(i, {
+		}, .04), S.to(a, {
 			opacity: 1,
 			duration: .16,
 			ease: "none"
 		}, .84);
 	} });
-	return h = b, b.to(s, {
+	return g = S, S.to(c, {
 		opacity: 1,
 		scale: 1,
 		rotation: 0,
 		duration: .68,
 		ease: "power4.out"
-	}), c && b.to(c, {
+	}), l && S.to(l, {
 		strokeDashoffset: 0,
 		duration: .92,
 		ease: "power3.inOut"
-	}, .08), b.to(l, {
+	}, .08), S.to(u, {
 		yPercent: 0,
 		opacity: 1,
 		duration: .66,
 		stagger: .1,
 		ease: "power4.out"
-	}, .26), u && b.to(u, {
+	}, .26), d && S.to(d, {
 		y: 0,
 		opacity: 1,
 		duration: .55,
 		ease: "power3.out"
-	}, .45), d && b.to(d, {
+	}, .45), f && S.to(f, {
 		scaleX: 1,
 		duration: .95,
 		ease: "power2.inOut"
-	}, .18), b.to({}, { duration: .24 }), () => {
-		window.clearTimeout(g), p?.removeEventListener("click", y), h?.kill(), document.body.style.overflow = "";
+	}, .18), S.to({}, { duration: .24 }), () => {
+		window.clearTimeout(_), r.removeEventListener("change", v), m?.removeEventListener("click", x), g?.kill(), document.body.style.overflow = "";
 	};
 }
 function Pf() {
@@ -16241,7 +16243,7 @@ function Pf() {
 			clearProps: "all"
 		}) : (document.querySelectorAll("[data-masked-reveal]").forEach((e) => {
 			Mf(e);
-			let t = e.querySelectorAll(".word"), n = !!e.closest(".hero");
+			let t = e.querySelectorAll(".word"), n = !!e.closest(".hero, .family-hero");
 			q.set(e, { autoAlpha: 1 }), n ? q.fromTo(t, {
 				yPercent: 110,
 				opacity: 0
@@ -16289,7 +16291,7 @@ function Pf() {
 				}
 			});
 		}), q.utils.toArray("[data-reveal]").forEach((e) => {
-			let t = !!e.closest(".hero"), n = Number(e.dataset.revealDelay || 0);
+			let t = !!e.closest(".hero, .family-hero"), n = Number(e.dataset.revealDelay || 0);
 			t ? q.fromTo(e, {
 				y: 20,
 				autoAlpha: 0
@@ -16363,63 +16365,160 @@ function Pf() {
 				t.removeEventListener("pointermove", a), t.removeEventListener("pointerleave", o);
 			});
 		}), Q.refresh());
+	}, s = () => {
+		a && q.ticker.remove(a), a = null, i?.destroy(), i = null;
+	}, c = () => {
+		if (!i) return;
+		let e = document.documentElement.style.overflow === "hidden" || document.body.style.overflow === "hidden";
+		e && !i.isStopped ? i.stop() : !e && i.isStopped && i.start();
+	}, l = () => {
+		t.matches || i || (i = new kf({
+			lerp: .085,
+			smoothWheel: !0,
+			wheelMultiplier: 1,
+			syncTouch: !1,
+			anchors: !0
+		}), i.on("scroll", Q.update), a = (e) => i?.raf(e * 1e3), q.ticker.add(a), q.ticker.lagSmoothing(0), c());
 	};
-	t.matches || (i = new kf({
-		lerp: .08,
-		smoothWheel: !0,
-		wheelMultiplier: .9,
-		anchors: !0
-	}), i.on("scroll", Q.update), a = (e) => i?.raf(e * 1e3), q.ticker.add(a), q.ticker.lagSmoothing(0));
-	let s = document.querySelector(".splash-screen"), c = !1, l = () => {
-		c || (c = !0, o());
+	l();
+	let u = new MutationObserver(c);
+	u.observe(document.documentElement, {
+		attributes: !0,
+		attributeFilter: ["style"]
+	}), u.observe(document.body, {
+		attributes: !0,
+		attributeFilter: ["style"]
+	});
+	let d = document.querySelector(".splash-screen"), f = !1, p = () => {
+		f || (f = !0, o());
 	};
-	s ? e.push(Nf(s, l, !1)) : l();
-	let u = document.querySelector("[data-replay-splash]");
-	if (u && s) {
+	d ? e.push(Nf(d, p, !1)) : p();
+	let m = document.querySelector("[data-replay-splash]");
+	if (m && d) {
 		let t = () => {
 			window.scrollTo({
 				top: 0,
 				behavior: "auto"
-			}), Nf(s, () => Q.refresh(), !0);
+			}), Nf(d, () => Q.refresh(), !0);
 		};
-		u.addEventListener("click", t), e.push(() => u.removeEventListener("click", t));
+		m.addEventListener("click", t), e.push(() => m.removeEventListener("click", t));
 	}
 	document.fonts && document.fonts.ready && document.fonts.ready.then(() => Q.refresh());
-	let d = (e) => {
-		e.matches && (a && q.ticker.remove(a), i?.destroy(), i = null, Q.getAll().forEach((e) => e.kill(!0)), q.set("[data-masked-reveal], [data-reveal], [data-reveal-item], [data-image-reveal]", {
+	let h = (e) => {
+		e.matches ? (s(), Q.getAll().forEach((e) => e.kill(!0)), q.set("[data-masked-reveal], [data-reveal], [data-reveal-item], [data-image-reveal]", {
 			autoAlpha: 1,
 			clearProps: "all"
-		}), s && (s.hidden = !0));
+		}), document.querySelectorAll("[data-masked-reveal], [data-reveal], [data-reveal-item]").forEach((e) => e.classList.add("is-revealed")), d && (d.hidden = !0)) : l();
 	};
-	t.addEventListener("change", d);
-	let f = (e) => {
-		e.persisted || (a && q.ticker.remove(a), i?.destroy(), Q.getAll().forEach((e) => e.kill()));
+	t.addEventListener("change", h);
+	let g = (e) => {
+		e.persisted || (s(), Q.getAll().forEach((e) => e.kill()));
 	};
-	return window.addEventListener("pagehide", f), e.push(() => {
-		t.removeEventListener("change", d), window.removeEventListener("pagehide", f), a && q.ticker.remove(a), i?.destroy(), Q.getAll().forEach((e) => e.kill());
+	return window.addEventListener("pagehide", g), e.push(() => {
+		t.removeEventListener("change", h), window.removeEventListener("pagehide", g), u.disconnect(), s(), Q.getAll().forEach((e) => e.kill());
 	}), () => {
 		e.forEach((e) => e());
 	};
 }
-// src/main.tsx
-var Ff = document.querySelector("#tile-transition-root");
-Ff || (Ff = document.createElement("div"), Ff.id = "tile-transition-root", document.body.appendChild(Ff)), (0, v.createRoot)(Ff).render(/* @__PURE__ */ (0, x.jsx)(Yt, {}));
-var If = document.querySelector("#best-designs-stream-root");
-If && (0, v.createRoot)(If).render(/* @__PURE__ */ (0, x.jsx)(Pt, {}));
-var Lf = document.querySelector("#step-stack-root");
-Lf && (0, v.createRoot)(Lf).render(/* @__PURE__ */ (0, x.jsx)(Ut, {}));
-var Rf = document.querySelector("#gallery-root");
-Rf && (0, v.createRoot)(Rf).render(/* @__PURE__ */ (0, x.jsx)(C, {}));
-var zf = document.querySelector("#collections-root");
-zf && (0, v.createRoot)(zf).render(/* @__PURE__ */ (0, x.jsx)(re, {}));
-var Bf = document.querySelector("#inquiry-root");
-Bf && (0, v.createRoot)(Bf).render(/* @__PURE__ */ (0, x.jsx)(w, {}));
-var Vf = document.querySelector(".order-announcement"), Hf = document.querySelector(".announcement-toggle"), Uf = () => {
-	let e = Vf?.classList.toggle("is-paused") ?? !1;
-	Hf?.setAttribute("aria-pressed", String(e)), Hf?.setAttribute("aria-label", `${e ? "Resume" : "Pause"} scrolling announcement`), Hf && (Hf.textContent = e ? "Play" : "Pause");
+// src/scroll-scenes.ts
+var Ff = ".bakery-menu-group,.menu-order-note > *,.chef-placeholder,.chef-copy > *,.chef-teaser > *,.cake-studio--direct,.collection-heading,.cake-collection [data-thumb],.footer-grid > div,.page-intro > :not([data-reveal]):not([data-masked-reveal])", If = {
+	duration: .8,
+	distance: 24,
+	touchDistance: 12,
+	stagger: .055
 };
-Hf?.addEventListener("click", Uf);
-var Wf = Pf();
+function Lf() {
+	let e = q.matchMedia();
+	return e.add({
+		all: "all",
+		reduce: "(prefers-reduced-motion: reduce)",
+		desktop: "(min-width: 821px) and (pointer: fine)"
+	}, (e) => {
+		if (e.conditions?.reduce) return;
+		let t = !!e.conditions?.desktop, n = q.context(() => {}), r = /* @__PURE__ */ new WeakSet(), i = 0, a = () => {
+			i ||= requestAnimationFrame(() => {
+				i = 0, Q.refresh();
+			});
+		}, o = (e) => {
+			let r = e.hasAttribute("data-thumb"), i = r && e.parentElement ? Array.from(e.parentElement.children).indexOf(e) % (t ? 4 : 2) : 0;
+			n.add(() => {
+				q.fromTo(e, {
+					opacity: r ? .35 : 0,
+					y: r ? 0 : t ? If.distance : If.touchDistance
+				}, {
+					opacity: 1,
+					y: 0,
+					duration: If.duration,
+					delay: i * If.stagger,
+					ease: "power3.out",
+					clearProps: "opacity,transform"
+				});
+			});
+		}, s = new IntersectionObserver((e) => {
+			e.forEach((e) => {
+				e.isIntersecting && (s.unobserve(e.target), o(e.target));
+			});
+		}, {
+			rootMargin: "0px 0px -24px 0px",
+			threshold: 0
+		}), c = (e) => {
+			(e.matches(Ff) ? [e, ...e.querySelectorAll(Ff)] : e.querySelectorAll(Ff)).forEach((e) => {
+				r.has(e) || (r.add(e), s.observe(e));
+			});
+		};
+		c(document.body);
+		let l = new MutationObserver((e) => {
+			let t = !1;
+			e.forEach((e) => e.addedNodes.forEach((e) => {
+				e instanceof Element && (c(e), t = !0);
+			})), t && a();
+		});
+		l.observe(document.querySelector("main") ?? document.body, {
+			childList: !0,
+			subtree: !0
+		}), t && n.add(() => {
+			document.querySelectorAll(".family-float img").forEach((e, t) => {
+				q.fromTo(e, {
+					scale: 1.18,
+					y: 8
+				}, {
+					y: t % 2 ? -12 : -8,
+					ease: "none",
+					scrollTrigger: {
+						trigger: ".family-hero",
+						start: "top top",
+						end: "bottom top",
+						scrub: .9,
+						invalidateOnRefresh: !0
+					}
+				});
+			});
+		});
+		let u = new ResizeObserver(a);
+		return u.observe(document.body), window.addEventListener("load", a), a(), () => {
+			s.disconnect(), l.disconnect(), u.disconnect(), window.removeEventListener("load", a), cancelAnimationFrame(i), n.revert();
+		};
+	}), () => e.revert();
+}
+// src/main.tsx
+var Rf = document.querySelector("#tile-transition-root");
+Rf || (Rf = document.createElement("div"), Rf.id = "tile-transition-root", document.body.appendChild(Rf)), (0, v.createRoot)(Rf).render(/* @__PURE__ */ (0, x.jsx)(Yt, {}));
+var zf = document.querySelector("#best-designs-stream-root");
+zf && (0, v.createRoot)(zf).render(/* @__PURE__ */ (0, x.jsx)(Pt, {}));
+var Bf = document.querySelector("#step-stack-root");
+Bf && (0, v.createRoot)(Bf).render(/* @__PURE__ */ (0, x.jsx)(Ut, {}));
+var Vf = document.querySelector("#gallery-root");
+Vf && (0, v.createRoot)(Vf).render(/* @__PURE__ */ (0, x.jsx)(C, {}));
+var Hf = document.querySelector("#collections-root");
+Hf && (0, v.createRoot)(Hf).render(/* @__PURE__ */ (0, x.jsx)(re, {}));
+var Uf = document.querySelector("#inquiry-root");
+Uf && (0, v.createRoot)(Uf).render(/* @__PURE__ */ (0, x.jsx)(w, {}));
+var Wf = document.querySelector(".order-announcement"), Gf = document.querySelector(".announcement-toggle"), Kf = () => {
+	let e = Wf?.classList.toggle("is-paused") ?? !1;
+	Gf?.setAttribute("aria-pressed", String(e)), Gf?.setAttribute("aria-label", `${e ? "Resume" : "Pause"} scrolling announcement`), Gf && (Gf.textContent = e ? "Play" : "Pause");
+};
+Gf?.addEventListener("click", Kf);
+var qf = Pf(), Jf = Lf();
 window.addEventListener("pagehide", (e) => {
-	e.persisted || (Wf(), Hf?.removeEventListener("click", Uf));
+	e.persisted || (qf(), Jf(), Gf?.removeEventListener("click", Kf));
 });

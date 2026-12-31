@@ -7,6 +7,8 @@ import { BestDesignsStream } from "@/components/best-designs-stream";
 import ProcessStepStack from "@/components/process-step-stack";
 import PageTileTransition from "@/components/page-tile-transition";
 import { initMotionSystem } from "./motion-system";
+import { initScrollScenes } from "./scroll-scenes";
+import "lenis/dist/lenis.css";
 import "./tailwind.css";
 import "./collections.css";
 
@@ -45,10 +47,12 @@ const toggleAnnouncement = () => {
 announcementToggle?.addEventListener("click", toggleAnnouncement);
 
 const cleanupMotion = initMotionSystem();
+const cleanupScrollScenes = initScrollScenes();
 
 window.addEventListener("pagehide", (event) => {
   if (!event.persisted) {
     cleanupMotion();
+    cleanupScrollScenes();
     announcementToggle?.removeEventListener("click", toggleAnnouncement);
   }
 });

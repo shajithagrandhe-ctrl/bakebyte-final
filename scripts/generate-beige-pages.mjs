@@ -47,10 +47,10 @@ function renderPage({ active, title, desc: description, main, bodyClass = "", ne
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/beige.css?v=2">
-  <link rel="stylesheet" href="assets/ui/app.css?v=9">
+  <link rel="stylesheet" href="assets/ui/app.css?v=10">
   <link rel="stylesheet" href="css/menu-and-chef.css?v=2">
   ${needsInquiryScript ? '<script src="js/inquiry.js" defer></script>' : ""}
-  <script type="module" src="assets/ui/app.js?v=9"></script>
+  <script type="module" src="assets/ui/app.js?v=10"></script>
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ""}>
   <a class="skip" href="#main">Skip to content</a>

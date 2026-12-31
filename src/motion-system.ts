@@ -45,7 +45,8 @@ function runSplashScreen(
   onComplete: () => void,
   forceReplay = false
 ): () => void {
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const reduced = motionPreference.matches;
   const navLogo = document.querySelector<HTMLImageElement>(".brand-logo");
   const navBrand = document.querySelector<HTMLElement>(".brand");
 
@@ -81,11 +82,15 @@ function runSplashScreen(
   let finished = false;
   let activeTl: gsap.core.Timeline | null = null;
   let safetyTimer = 0;
+  const onMotionPreference = (event: MediaQueryListEvent) => {
+    if (event.matches) finish();
+  };
 
   const finish = () => {
     if (finished) return;
     finished = true;
     window.clearTimeout(safetyTimer);
+    motionPreference.removeEventListener("change", onMotionPreference);
     activeTl?.kill();
     splash.hidden = true;
     if (navBrand) gsap.set(navBrand, { clearProps: "opacity" });
@@ -100,6 +105,7 @@ function runSplashScreen(
     document.body.style.overflow = "";
     onComplete();
   };
+  motionPreference.addEventListener("change", onMotionPreference);
 
   // Reset initial states cleanly for replay
   splash.hidden = false;
@@ -233,6 +239,7 @@ function runSplashScreen(
 
   return () => {
     window.clearTimeout(safetyTimer);
+    motionPreference.removeEventListener("change", onMotionPreference);
     skipBtn?.removeEventListener("click", onSkip);
     activeTl?.kill();
     document.body.style.overflow = "";
@@ -306,7 +313,7 @@ export function initMotionSystem(): () => void {
     document.querySelectorAll<HTMLElement>("[data-masked-reveal]").forEach((element) => {
       splitMaskedReveal(element);
       const words = element.querySelectorAll<HTMLElement>(".word");
-      const isHero = Boolean(element.closest(".hero"));
+      const isHero = Boolean(element.closest(".hero, .family-hero"));
       gsap.set(element, { autoAlpha: 1 });
       if (isHero) {
         gsap.fromTo(
@@ -361,7 +368,7 @@ export function initMotionSystem(): () => void {
 
     // Single reveal elements
     gsap.utils.toArray<HTMLElement>("[data-reveal]").forEach((el) => {
-      const isHero = Boolean(el.closest(".hero"));
+      const isHero = Boolean(el.closest(".hero, .family-hero"));
       const delay = Number(el.dataset.revealDelay || 0);
       if (isHero) {
         gsap.fromTo(
@@ -461,18 +468,38 @@ export function initMotionSystem(): () => void {
   };
 
   // Single Lenis instance synced with GSAP ticker
-  if (!reducedMedia.matches) {
+  const stopSmoothScroll = () => {
+    if (onTick) gsap.ticker.remove(onTick);
+    onTick = null;
+    lenis?.destroy();
+    lenis = null;
+  };
+  const syncScrollLock = () => {
+    if (!lenis) return;
+    const locked = document.documentElement.style.overflow === "hidden" || document.body.style.overflow === "hidden";
+    if (locked && !lenis.isStopped) lenis.stop();
+    else if (!locked && lenis.isStopped) lenis.start();
+  };
+  const startSmoothScroll = () => {
+    if (reducedMedia.matches || lenis) return;
     lenis = new Lenis({
-      lerp: 0.08,
+      lerp: 0.085,
       smoothWheel: true,
-      wheelMultiplier: 0.9,
+      wheelMultiplier: 1,
+      syncTouch: false,
       anchors: true,
     });
     lenis.on("scroll", ScrollTrigger.update);
     onTick = (time: number) => lenis?.raf(time * 1000);
     gsap.ticker.add(onTick);
     gsap.ticker.lagSmoothing(0);
-  }
+    syncScrollLock();
+  };
+  startSmoothScroll();
+  // The gallery and intro can lock scrolling without a moving page underneath.
+  const scrollLockObserver = new MutationObserver(syncScrollLock);
+  scrollLockObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["style"] });
+  scrollLockObserver.observe(document.body, { attributes: true, attributeFilter: ["style"] });
 
   // Run splash screen (first visit per session) then trigger hero & scroll animations
   const splash = document.querySelector<HTMLElement>(".splash-screen");
@@ -506,23 +533,22 @@ export function initMotionSystem(): () => void {
 
   const onReducedChange = (e: MediaQueryListEvent) => {
     if (e.matches) {
-      if (onTick) gsap.ticker.remove(onTick);
-      lenis?.destroy();
-      lenis = null;
+      stopSmoothScroll();
       ScrollTrigger.getAll().forEach((t) => t.kill(true));
       gsap.set("[data-masked-reveal], [data-reveal], [data-reveal-item], [data-image-reveal]", {
         autoAlpha: 1,
         clearProps: "all",
       });
+      document.querySelectorAll<HTMLElement>("[data-masked-reveal], [data-reveal], [data-reveal-item]")
+        .forEach((element) => element.classList.add("is-revealed"));
       if (splash) splash.hidden = true;
-    }
+    } else startSmoothScroll();
   };
   reducedMedia.addEventListener("change", onReducedChange);
 
   const onPageHide = (e: PageTransitionEvent) => {
     if (!e.persisted) {
-      if (onTick) gsap.ticker.remove(onTick);
-      lenis?.destroy();
+      stopSmoothScroll();
       ScrollTrigger.getAll().forEach((t) => t.kill());
     }
   };
@@ -531,8 +557,8 @@ export function initMotionSystem(): () => void {
   cleanups.push(() => {
     reducedMedia.removeEventListener("change", onReducedChange);
     window.removeEventListener("pagehide", onPageHide);
-    if (onTick) gsap.ticker.remove(onTick);
-    lenis?.destroy();
+    scrollLockObserver.disconnect();
+    stopSmoothScroll();
     ScrollTrigger.getAll().forEach((t) => t.kill());
   });
 

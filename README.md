@@ -49,6 +49,10 @@ Original logo supplied by the owner. Gallery sources: assets/images/gallery/SOUR
 
 Process illustrations: assets/images/process-sheet.png, displayed as CSS crops of a generated contact sheet; replace with actual making-of photographs when available.
 
+## Scroll motion
+
+A single Lenis instance smooths mouse-wheel scrolling and pauses behind gallery overlays. `src/scroll-scenes.ts` adds section reveals and restrained photo parallax, observes React-mounted gallery content, and reverts its effects when reduced motion is enabled. Touch scrolling remains native. Lenis styles are included in the application bundle.
+
 ## Checks
 
     npm install
