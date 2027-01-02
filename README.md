@@ -25,7 +25,7 @@ Dependencies and configuration are already installed; there is no need to run a 
 
 ## Pages
 
-- index.html: continuous Home, Cake gallery, Menu, About the Chef, and Plan a cake sections, with navigation highlighting the section in view
+- index.html: continuous Home, Menu, Cake gallery, About the Chef, and FAQ sections, with navigation highlighting the section in view
 - about.html: About the Chef, with editable sample biography and a portrait placeholder
 - how-it-works.html: compatibility route showing About the Chef
 - cake-gallery.html: sticky React gallery with five enhanced Reel thumbnails and two newer Instagram photos, all linking to their originals

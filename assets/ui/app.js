@@ -16544,7 +16544,7 @@ function Bf() {
 	}, s = () => {
 		i = !0;
 	}, c = () => {
-		!i && location.hash && document.body.style.overflow !== "hidden" && (e.find((e) => `#${e.id}` === location.hash)?.scrollIntoView({
+		!i && location.hash && document.body.style.overflow !== "hidden" && (document.getElementById(location.hash.slice(1))?.scrollIntoView({
 			behavior: "instant",
 			block: "start"
 		}), o());

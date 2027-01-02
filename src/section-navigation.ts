@@ -23,7 +23,7 @@ export function initSectionNavigation(): () => void {
   const markInteraction = () => { interacted = true; };
   const alignInitialHash = () => {
     if (interacted || !location.hash || document.body.style.overflow === "hidden") return;
-    const target = sections.find(section => `#${section.id}` === location.hash);
+    const target = document.getElementById(location.hash.slice(1));
     target?.scrollIntoView({ behavior: "instant", block: "start" });
     schedule();
   };

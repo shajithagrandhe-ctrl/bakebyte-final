@@ -28,7 +28,7 @@ const SPLASH_HTML = `
   </div>`;
 
 function renderPage({ active, title, desc: description, main, bodyClass = "", needsInquiryScript = false, includeSplash = false }) {
-  const anchors = { "index.html": "home", "cake-gallery.html": "cake-gallery", "menu.html": "menu", "about.html": "about-chef", "customization.html": "place-order" };
+  const anchors = { "index.html": "home", "cake-gallery.html": "cake-gallery", "menu.html": "menu", "about.html": "about-chef", "customization.html": "place-order", "faq.html": "faqs" };
   const continuous = bodyClass.includes("is-continuous-home");
   const navLink = (href, label, cls = "") =>
     `<a href="${continuous ? "" : "index.html"}#${anchors[href]}"${cls ? ` class="${cls}"` : ""}${active === href ? ` aria-current="${continuous ? "location" : "page"}"` : ""}>${label}</a>`;
@@ -75,10 +75,10 @@ function renderPage({ active, title, desc: description, main, bodyClass = "", ne
       <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Main navigation">
         ${navLink("index.html", "Home")}
-        ${navLink("cake-gallery.html", "Cake gallery")}
         ${navLink("menu.html", "Menu")}
+        ${navLink("cake-gallery.html", "Cake gallery")}
         ${navLink("about.html", "About the Chef")}
-        ${navLink("customization.html", "Plan a cake", "nav-cta")}
+        ${navLink("faq.html", "FAQ")}
       </nav>
     </div>
   </header>
@@ -102,10 +102,10 @@ function renderPage({ active, title, desc: description, main, bodyClass = "", ne
           <h2>Explore</h2>
           <nav class="footer-links" aria-label="Footer navigation">
             <a href="${continuous ? "" : "index.html"}#home">Home</a>
-            <a href="${continuous ? "" : "index.html"}#cake-gallery">Cake gallery</a>
             <a href="${continuous ? "" : "index.html"}#menu">Menu</a>
+            <a href="${continuous ? "" : "index.html"}#cake-gallery">Cake gallery</a>
             <a href="${continuous ? "" : "index.html"}#about-chef">About the Chef</a>
-            <a href="${continuous ? "" : "index.html"}#place-order">Plan a cake</a>
+            <a href="${continuous ? "" : "index.html"}#faqs">FAQ</a>
           </nav>
         </div>
         <div>
@@ -172,6 +172,24 @@ const HOME_MAIN = `
 
   ${CHEF_TEASER}
 
+
+
+  <section class="section">
+    <div class="container">
+      <div class="family-cta-card" data-reveal>
+        <span class="badge">Get started</span>
+        <h2>Ready to plan your custom cake?</h2>
+        <p>Share your celebration date, servings, flavor, and design idea. The owner replies personally on WhatsApp.</p>
+        <div class="family-actions" style="padding-top: 10px">
+          <a class="family-pill family-pill--dark" href="index.html#place-order" data-magnetic>Plan a cake</a>
+          <a class="family-pill family-pill--light" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Place order</a>
+        </div>
+      </div>
+    </div>
+  </section>
+`;
+
+const FAQ_MAIN = `
   <section class="section section-alt" id="faqs">
     <div class="container faq-centered">
       <div class="faq-centered-head">
@@ -200,20 +218,6 @@ const HOME_MAIN = `
           <summary>Can I send my own cake design or photo?</summary>
           <div class="faq-answer">Yes. Share your reference links or photos directly in the WhatsApp chat with the owner.</div>
         </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="family-cta-card" data-reveal>
-        <span class="badge">Get started</span>
-        <h2>Ready to plan your custom cake?</h2>
-        <p>Share your celebration date, servings, flavor, and design idea. The owner replies personally on WhatsApp.</p>
-        <div class="family-actions" style="padding-top: 10px">
-          <a class="family-pill family-pill--dark" href="index.html#place-order" data-magnetic>Plan a cake</a>
-          <a class="family-pill family-pill--light" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Place order</a>
-        </div>
       </div>
     </div>
   </section>
@@ -285,10 +289,10 @@ const continuousSection = (id, label, content) => `<section id="${id}" data-page
 const sectionHeading = (content) => content.replaceAll("<h1", "<h2").replaceAll("</h1>", "</h2>");
 const CONTINUOUS_MAIN = [
   continuousSection("home", "Home", HOME_MAIN),
-  continuousSection("cake-gallery", "Cake gallery", sectionHeading(GALLERY_MAIN)),
   continuousSection("menu", "Menu", sectionHeading(MENU_MAIN)),
-  continuousSection("about-chef", "About the Chef", sectionHeading(CHEF_MAIN)),
-  continuousSection("place-order", "Plan a cake", sectionHeading(CUSTOMIZATION_MAIN)),
+  continuousSection("cake-gallery", "Cake gallery", sectionHeading(GALLERY_MAIN)),
+  continuousSection("about-chef", "About the Chef", sectionHeading(CHEF_MAIN) + `<div id="place-order">${sectionHeading(CUSTOMIZATION_MAIN)}</div>`),
+  FAQ_MAIN.replace('id="faqs"', 'id="faqs" data-page-section aria-label="FAQ"'),
 ].join("\n").replaceAll('href="index.html#', 'href="#');
 
 const PAGES = [
@@ -300,7 +304,7 @@ const PAGES = [
   // Keep legacy routes aligned with the clean beige shell so no external bookmark breaks
   { file: "menu.html", active: "menu.html", title: "Menu", desc: "Explore cakes, brownies, cheesecakes, cookies, desserts, and savouries. Custom bakes, bulk orders, and event treats from BAKE BYTE Ongole.", main: MENU_MAIN },
   { file: "about.html", active: "about.html", title: "About the Chef", desc: "Meet the maker behind BAKE BYTE’s custom bakes and treats in Ongole.", main: CHEF_MAIN },
-  { file: "faq.html", active: "index.html", title: "FAQs", desc: "Answers about 24-hour notice, pickup only, customization pricing, and how to order from BAKE BYTE.", main: HOME_MAIN, bodyClass: "is-family-home" },
+  { file: "faq.html", active: "faq.html", title: "FAQs", desc: "Answers about 24-hour notice, pickup only, customization pricing, and how to order from BAKE BYTE.", main: FAQ_MAIN, bodyClass: "is-family-home" },
   { file: "contact.html", active: "customization.html", title: "Plan a cake", desc: "Place your custom cake order directly with BAKE BYTE on WhatsApp.", main: CUSTOMIZATION_MAIN },
 ];
 
