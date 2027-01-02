@@ -27,38 +27,40 @@ const STREAM_CAKES: StreamImage[] = [
 ];
 
 export function BestDesignsStream() {
-  return (
-    <ImageStreamHero
-      images={STREAM_CAKES}
-      cards={9}
-      speed={20}
-      axis={55}
-      path={{ cardRadius: 0.7 }}
-      className="stream-stage stream-stage--full"
-    >
-      <div className="stream-overlay">
-        <div className="stream-copy">
-          <span className="badge">Best cake designs</span>
-          <h2>Favorites from our kitchen.</h2>
-          <p>
-            Real homemade cakes crafted for birthdays, engagements, and
-            milestone celebrations in Ongole.
-          </p>
-          <div className="family-actions" style={{ paddingTop: "8px" }}>
-            <a className="family-pill family-pill--dark" href="cake-gallery.html">
-              View cake gallery
-            </a>
-            <a
-              className="family-pill family-pill--light"
-              href="https://www.instagram.com/bake.byte_ongole/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              @bake.byte_ongole ↗
-            </a>
-          </div>
-        </div>
+  const [phone, setPhone] = React.useState(() => typeof window !== "undefined" && window.matchMedia("(max-width: 640px)").matches);
+  React.useEffect(() => {
+    const media = window.matchMedia("(max-width: 640px)");
+    const update = () => setPhone(media.matches);
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
+  const galleryHref = document.body.classList.contains("is-continuous-home") ? "#cake-gallery" : "index.html#cake-gallery";
+  const copy = (
+    <div className="stream-copy">
+      <span className="badge">Best cake designs</span>
+      <h2>Favorites from our kitchen.</h2>
+      <p>Real homemade cakes crafted for birthdays, engagements, and milestone celebrations in Ongole.</p>
+      <div className="family-actions" style={{ paddingTop: "8px" }}>
+        <a className="family-pill family-pill--dark" href={galleryHref}>View cake gallery</a>
+        <a className="family-pill family-pill--light" href="https://www.instagram.com/bake.byte_ongole/" target="_blank" rel="noopener noreferrer">@bake.byte_ongole ↗</a>
       </div>
+    </div>
+  );
+  if (phone) return (
+    <div className="mobile-cake-showcase">
+      {copy}
+      <div className="mobile-cake-grid">
+        {STREAM_CAKES.slice(0, 4).map(image => (
+          <a href={galleryHref} key={image.src} aria-label={`View ${image.alt} in the cake gallery`}>
+            <img src={image.src} alt={image.alt} width="320" height="400" loading="lazy" decoding="async" />
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+  return (
+    <ImageStreamHero images={STREAM_CAKES} cards={9} speed={20} axis={55} path={{ cardRadius: 0.7 }} className="stream-stage stream-stage--full">
+      <div className="stream-overlay">{copy}</div>
     </ImageStreamHero>
   );
 }

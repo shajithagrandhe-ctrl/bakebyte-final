@@ -508,6 +508,7 @@ export function initMotionSystem(): () => void {
     if (animationsStarted) return;
     animationsStarted = true;
     initPageAnimations();
+    window.dispatchEvent(new Event("bakebyte:motion-ready"));
   };
 
   if (splash) {

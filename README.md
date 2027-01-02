@@ -25,7 +25,7 @@ Dependencies and configuration are already installed; there is no need to run a 
 
 ## Pages
 
-- index.html: hero, real featured cake designs, inquiry CTA
+- index.html: continuous Home, Cake gallery, Menu, About the Chef, and Plan a cake sections, with navigation highlighting the section in view
 - about.html: About the Chef, with editable sample biography and a portrait placeholder
 - how-it-works.html: compatibility route showing About the Chef
 - cake-gallery.html: sticky React gallery with five enhanced Reel thumbnails and two newer Instagram photos, all linking to their originals
@@ -48,6 +48,10 @@ Place order opens a direct WhatsApp chat with +918008823037. The website has no 
 Original logo supplied by the owner. Gallery sources: assets/images/gallery/SOURCES.md. Thumbnails are a manual snapshot, not an automatically synchronized feed. Instagram may require login to watch a Reel.
 
 Process illustrations: assets/images/process-sheet.png, displayed as CSS crops of a generated contact sheet; replace with actual making-of photographs when available.
+
+## Section navigation
+
+Header navigation scrolls through the homepage sections. The individual HTML routes remain available for saved links. `src/section-navigation.ts` keeps the matching navigation link active while scrolling and restores direct section links after the React gallery mounts. Phones up to 640px use a compact cake-photo grid; larger screens retain the animated showcase.
 
 ## Scroll motion
 

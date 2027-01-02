@@ -28,8 +28,10 @@ const SPLASH_HTML = `
   </div>`;
 
 function renderPage({ active, title, desc: description, main, bodyClass = "", needsInquiryScript = false, includeSplash = false }) {
+  const anchors = { "index.html": "home", "cake-gallery.html": "cake-gallery", "menu.html": "menu", "about.html": "about-chef", "customization.html": "place-order" };
+  const continuous = bodyClass.includes("is-continuous-home");
   const navLink = (href, label, cls = "") =>
-    `<a href="${href}"${cls ? ` class="${cls}"` : ""}${active === href ? ' aria-current="page"' : ""}>${label}</a>`;
+    `<a href="${continuous ? "" : "index.html"}#${anchors[href]}"${cls ? ` class="${cls}"` : ""}${active === href ? ` aria-current="${continuous ? "location" : "page"}"` : ""}>${label}</a>`;
 
   return `<!doctype html>
 <html lang="en">
@@ -46,11 +48,11 @@ function renderPage({ active, title, desc: description, main, bodyClass = "", ne
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/beige.css?v=2">
-  <link rel="stylesheet" href="assets/ui/app.css?v=10">
-  <link rel="stylesheet" href="css/menu-and-chef.css?v=2">
+  <link rel="stylesheet" href="css/beige.css?v=3">
+  <link rel="stylesheet" href="assets/ui/app.css?v=11">
+  <link rel="stylesheet" href="css/menu-and-chef.css?v=3">
   ${needsInquiryScript ? '<script src="js/inquiry.js" defer></script>' : ""}
-  <script type="module" src="assets/ui/app.js?v=10"></script>
+  <script type="module" src="assets/ui/app.js?v=11"></script>
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ""}>
   <a class="skip" href="#main">Skip to content</a>
@@ -89,7 +91,7 @@ function renderPage({ active, title, desc: description, main, bodyClass = "", ne
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a class="footer-brand" href="index.html">
+          <a class="footer-brand" href="${continuous ? "" : "index.html"}#home">
             <img src="assets/images/branding/logo-mark.png" width="34" height="34" alt="">
             <span>BAKE BYTE</span>
           </a>
@@ -99,11 +101,11 @@ function renderPage({ active, title, desc: description, main, bodyClass = "", ne
         <div>
           <h2>Explore</h2>
           <nav class="footer-links" aria-label="Footer navigation">
-            <a href="index.html">Home</a>
-            <a href="cake-gallery.html">Cake gallery</a>
-            <a href="menu.html">Menu</a>
-            <a href="about.html">About the Chef</a>
-            <a href="customization.html">Plan a cake</a>
+            <a href="${continuous ? "" : "index.html"}#home">Home</a>
+            <a href="${continuous ? "" : "index.html"}#cake-gallery">Cake gallery</a>
+            <a href="${continuous ? "" : "index.html"}#menu">Menu</a>
+            <a href="${continuous ? "" : "index.html"}#about-chef">About the Chef</a>
+            <a href="${continuous ? "" : "index.html"}#place-order">Plan a cake</a>
           </nav>
         </div>
         <div>
@@ -209,7 +211,7 @@ const HOME_MAIN = `
         <h2>Ready to plan your custom cake?</h2>
         <p>Share your celebration date, servings, flavor, and design idea. The owner replies personally on WhatsApp.</p>
         <div class="family-actions" style="padding-top: 10px">
-          <a class="family-pill family-pill--dark" href="customization.html" data-magnetic>Plan a cake</a>
+          <a class="family-pill family-pill--dark" href="index.html#place-order" data-magnetic>Plan a cake</a>
           <a class="family-pill family-pill--light" href="https://wa.me/918008823037" target="_blank" rel="noopener noreferrer">Place order</a>
         </div>
       </div>
@@ -279,8 +281,18 @@ const PRIVACY_MAIN = `
   </section>
 `;
 
+const continuousSection = (id, label, content) => `<section id="${id}" data-page-section aria-label="${label}">${content}</section>`;
+const sectionHeading = (content) => content.replaceAll("<h1", "<h2").replaceAll("</h1>", "</h2>");
+const CONTINUOUS_MAIN = [
+  continuousSection("home", "Home", HOME_MAIN),
+  continuousSection("cake-gallery", "Cake gallery", sectionHeading(GALLERY_MAIN)),
+  continuousSection("menu", "Menu", sectionHeading(MENU_MAIN)),
+  continuousSection("about-chef", "About the Chef", sectionHeading(CHEF_MAIN)),
+  continuousSection("place-order", "Plan a cake", sectionHeading(CUSTOMIZATION_MAIN)),
+].join("\n").replaceAll('href="index.html#', 'href="#');
+
 const PAGES = [
-  { file: "index.html", active: "index.html", title: "Custom homemade cakes", desc: "Fully customized homemade cakes in Ongole. Preorder at least 24 hours ahead. Pickup only.", main: HOME_MAIN, bodyClass: "is-family-home", includeSplash: true },
+  { file: "index.html", active: "index.html", title: "Custom homemade cakes", desc: "Fully customized homemade cakes in Ongole. Preorder at least 24 hours ahead. Pickup only.", main: CONTINUOUS_MAIN, bodyClass: "is-family-home is-continuous-home", includeSplash: true },
   { file: "cake-gallery.html", active: "cake-gallery.html", title: "Cake gallery", desc: "Explore homemade custom cake designs by occasion from BAKE BYTE Ongole.", main: GALLERY_MAIN },
   { file: "how-it-works.html", active: "about.html", title: "About the Chef", desc: "Meet the maker behind BAKE BYTE’s custom bakes and treats in Ongole.", main: CHEF_MAIN },
   { file: "customization.html", active: "customization.html", title: "Plan a cake", desc: "Place your custom cake order directly with BAKE BYTE on WhatsApp.", main: CUSTOMIZATION_MAIN },
@@ -293,7 +305,7 @@ const PAGES = [
 ];
 
 for (const p of PAGES) {
-  await writeFile(join(root, p.file), renderPage(p), "utf8");
+  await writeFile(join(root, p.file), renderPage(p).replace(/^[\t ]+$/gm, ""), "utf8");
 }
 
 console.log(`Generated ${PAGES.length} clean minimal beige HTML pages.`);

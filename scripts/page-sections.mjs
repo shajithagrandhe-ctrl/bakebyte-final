@@ -48,7 +48,7 @@ export const CHEF_MAIN = `
       <p>“My favourite part is bringing an idea to the table: choosing flavours, exploring colours, and adding the small details that make a bake feel personal.”</p>
       <p>“Through BAKE BYTE, I hope to share a little warmth with every celebration, one custom bake at a time.”</p>
       <div class="chef-signature">With love, the BAKE BYTE kitchen</div>
-      <a class="text-link" href="menu.html">Explore the menu →</a>
+      <a class="text-link" href="index.html#menu">Explore the menu →</a>
     </div>
   </section>`;
 
@@ -59,5 +59,5 @@ export const CHEF_TEASER = `
       <h2 id="meet-chef-title">A personal touch, in every bake.</h2>
       <p>Meet the maker behind BAKE BYTE and the little details that make each celebration feel like yours.</p>
     </div>
-    <a class="text-link" href="about.html">Meet the chef →</a>
+    <a class="text-link" href="index.html#about-chef">Meet the chef →</a>
   </section>`;

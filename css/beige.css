@@ -424,7 +424,7 @@ html.js [data-reveal-item].is-revealed {
   background: var(--bg-soft);
 }
 
-.nav a[aria-current="page"] {
+.nav a[aria-current] {
   color: var(--ink);
   background: var(--bg-wash);
 }
@@ -441,7 +441,7 @@ html.js [data-reveal-item].is-revealed {
   color: var(--accent-ink);
 }
 
-.nav a.nav-cta[aria-current="page"] {
+.nav a.nav-cta[aria-current] {
   background: var(--accent);
   color: var(--accent-ink);
 }
@@ -894,7 +894,7 @@ html.js [data-reveal-item].is-revealed {
 }
 
 .faq-item summary::after {
-  content: "+";
+  content: "↓";
   font-size: 1.25rem;
   font-weight: 400;
   color: var(--accent-deep);
@@ -903,7 +903,7 @@ html.js [data-reveal-item].is-revealed {
 }
 
 .faq-item[open] summary::after {
-  transform: rotate(45deg);
+  transform: rotate(180deg);
 }
 
 .faq-item summary:hover {
@@ -959,10 +959,11 @@ html.js [data-reveal-item].is-revealed {
    ============================================================================ */
 .page-intro {
   padding-block: clamp(44px, 6vw, 76px) clamp(28px, 4vw, 44px);
-  max-width: 760px;
+  max-width: var(--container);
 }
 
-.page-intro h1 {
+.page-intro :is(h1, h2) {
+  max-width: 760px;
   margin: 14px 0 14px;
   font-family: var(--font-display);
   font-size: clamp(2.4rem, 4.8vw, 3.9rem);
@@ -1962,7 +1963,7 @@ body.is-family-home .nav a:hover {
   background: #f6f4f0;
 }
 
-body.is-family-home .nav a[aria-current="page"] {
+body.is-family-home .nav a[aria-current] {
   color: #171717;
   background: #f2f0ed;
 }
@@ -2620,7 +2621,7 @@ body.is-step-stack-page .nav a {
 }
 
 body.is-step-stack-page .nav a:hover,
-body.is-step-stack-page .nav a[aria-current="page"] {
+body.is-step-stack-page .nav a[aria-current] {
   background: rgba(255, 255, 255, 0.12);
   color: #ffffff;
 }

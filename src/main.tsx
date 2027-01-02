@@ -8,6 +8,7 @@ import ProcessStepStack from "@/components/process-step-stack";
 import PageTileTransition from "@/components/page-tile-transition";
 import { initMotionSystem } from "./motion-system";
 import { initScrollScenes } from "./scroll-scenes";
+import { initSectionNavigation } from "./section-navigation";
 import "lenis/dist/lenis.css";
 import "./tailwind.css";
 import "./collections.css";
@@ -48,11 +49,13 @@ announcementToggle?.addEventListener("click", toggleAnnouncement);
 
 const cleanupMotion = initMotionSystem();
 const cleanupScrollScenes = initScrollScenes();
+const cleanupSectionNavigation = initSectionNavigation();
 
 window.addEventListener("pagehide", (event) => {
   if (!event.persisted) {
     cleanupMotion();
     cleanupScrollScenes();
+    cleanupSectionNavigation();
     announcementToggle?.removeEventListener("click", toggleAnnouncement);
   }
 });
